@@ -1,22 +1,33 @@
 class Solution {
     public List<List<Integer>> allPathsSourceTarget(int[][] graph) {
-        List<List<Integer>> ans = new ArrayList<>();
-        List<Integer> path = new ArrayList<>();
-        path.add(0);
-        findPath(0,graph,path, ans);
-        return ans;
-    }
+      List<List<Integer>> ans = new ArrayList<>();
 
-    private void findPath(int node,int[][]graph, List<Integer> path, List<List<Integer>> ans){
-        if( node == graph.length-1) {
-            ans.add(new ArrayList<>(path));
-            return;
+      List<Integer> initialPath = new ArrayList<>();
+      initialPath.add(0);   // first node
+
+      Queue <List<Integer>> q = new LinkedList<>();
+      q.add(initialPath);       // [ [0] ]
+
+      int destination = graph.length -1;
+      
+      while(!q.isEmpty()){
+        List<Integer> path = q.poll();
+
+        int node = path.get(path.size() - 1 ); 
+
+        if(node == destination){    // if path contains destination
+            ans.add(path);
+            continue;
         }
+
         
         for(int neighour : graph[node]){
-            path.add(neighour);
-            findPath(neighour, graph, path, ans);
-            path.remove(path.size() -1);
+            List<Integer> newPath = new ArrayList<>(path);  // copy of old path
+            newPath.add(neighour);
+            q.add(newPath);
         }
+
+      }
+      return ans;
     }
 }
