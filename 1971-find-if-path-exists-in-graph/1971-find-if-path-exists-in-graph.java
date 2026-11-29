@@ -27,7 +27,8 @@ class Solution {
         while(!q.isEmpty()){
             int node = q.poll();
 
-            if(visited[destination] == 1) return true;
+            if(node == destination) return true;
+            // if(visited[destination] == 1) return true;
             for(int neighour : adjList.get(node)){
                 if(visited[neighour] != 1){
                     q.add(neighour);
