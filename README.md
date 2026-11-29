@@ -592,6 +592,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0733-flood-fill) |
 | [0797-all-paths-from-source-to-target](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0797-all-paths-from-source-to-target) |
+| [1971-find-if-path-exists-in-graph](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
 | ------- |
@@ -650,6 +651,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0733-flood-fill) |
 | [0797-all-paths-from-source-to-target](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0797-all-paths-from-source-to-target) |
+| [1971-find-if-path-exists-in-graph](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## DP on Trees
 |  |
 | ------- |
@@ -692,11 +694,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0547-number-of-provinces](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0547-number-of-provinces) |
 | [0200-number-of-islands](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0200-number-of-islands) |
+| [1971-find-if-path-exists-in-graph](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0547-number-of-provinces) |
 | [0797-all-paths-from-source-to-target](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0797-all-paths-from-source-to-target) |
+| [1971-find-if-path-exists-in-graph](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Counting Sort
 |  |
 | ------- |
