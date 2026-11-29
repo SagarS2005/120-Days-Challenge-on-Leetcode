@@ -26,13 +26,14 @@ class Solution {
         visited[source] = 1;
         while(!q.isEmpty()){
             int node = q.poll();
-           
+
+            if(visited[destination] == 1) return true;
             for(int neighour : adjList.get(node)){
                 if(visited[neighour] != 1){
                     q.add(neighour);
                     visited[neighour] = 1;
                 }
-                if(visited[destination]== 1) return true;  
+                // if(visited[destination]== 1) return true;  
             }
         }
         return false;
