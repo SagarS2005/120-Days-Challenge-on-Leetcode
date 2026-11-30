@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0561-array-partition) |
 | [0200-number-of-islands](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0733-flood-fill) |
+| [0542-01-matrix](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0542-01-matrix) |
 ## Two Pointers
 |  |
 | ------- |
@@ -272,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0062-unique-paths) |
 | [0198-house-robber](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0198-house-robber) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [0542-01-matrix](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0542-01-matrix) |
 ## Sliding Window
 |  |
 | ------- |
@@ -405,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0200-number-of-islands](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0733-flood-fill) |
+| [0542-01-matrix](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0542-01-matrix) |
 ## Simulation
 |  |
 | ------- |
@@ -652,6 +655,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0733-flood-fill) |
 | [0797-all-paths-from-source-to-target](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0797-all-paths-from-source-to-target) |
 | [1971-find-if-path-exists-in-graph](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
+| [0542-01-matrix](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0542-01-matrix) |
 ## DP on Trees
 |  |
 | ------- |
