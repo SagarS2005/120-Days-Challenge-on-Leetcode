@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0733-flood-fill) |
 | [0542-01-matrix](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0542-01-matrix) |
+| [0994-rotting-oranges](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0994-rotting-oranges) |
 ## Two Pointers
 |  |
 | ------- |
@@ -408,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0733-flood-fill) |
 | [0542-01-matrix](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0542-01-matrix) |
+| [0994-rotting-oranges](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0994-rotting-oranges) |
 ## Simulation
 |  |
 | ------- |
@@ -658,6 +660,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1971-find-if-path-exists-in-graph](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 | [0542-01-matrix](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0542-01-matrix) |
 | [0841-keys-and-rooms](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0841-keys-and-rooms) |
+| [0994-rotting-oranges](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0994-rotting-oranges) |
 ## DP on Trees
 |  |
 | ------- |
