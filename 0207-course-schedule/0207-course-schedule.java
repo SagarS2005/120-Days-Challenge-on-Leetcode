@@ -28,9 +28,9 @@ class Solution {
             count++;
 
             for(int child : adj.get(course)){
-                indegree[child]--;
+                indegree[child]--; // dependency  on parent
                 
-                if(indegree[child] == 0){
+                if(indegree[child] == 0){   // no more dependent on parentNode
                     q.add(child);
                 }
             }
