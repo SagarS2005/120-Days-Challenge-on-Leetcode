@@ -23,7 +23,24 @@ class Solution {
             }
         }
 
+        int[] ans = new int[numCourses];
+        int index = 0;
 
+        while (!q.isEmpty()) {
+            int course = q.poll();
+            ans[index++] = course; // Direct array insertion
+
+            for (int child : adj.get(course)) {
+                if (--indegree[child] == 0) {
+                    q.add(child);
+                }
+            }
+        }
+
+        return (index == numCourses) ? ans : new int[0];
+
+
+    /*
         ArrayList<Integer> ans = new ArrayList<>();
 
         while(!q.isEmpty()){
@@ -41,6 +58,7 @@ class Solution {
         if(ans.size() != numCourses) return new int[] {};
 
         return ans.stream().mapToInt(Integer::intValue).toArray();
+    */
 
     }
 }
