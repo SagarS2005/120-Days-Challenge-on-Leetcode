@@ -4,14 +4,16 @@ class Solution {
 
         for(int num : nums){
             if(pq.size() < k){
-                pq.offer(num);  // it will take O(n log n)
+                pq.offer(num);  // it will take O(k log k)
             }
 
-            else if(pq.peek() < num){
+            else if(pq.peek() < num){   // it will take O((n -k) logK )
                 pq.poll();
                 pq.offer(num);
             }
         }
+
+        // Total Complexity : O(K logK) + O((n- K) log K) => O(K logK + n log K - k log K) =  n log K
 
         return pq.peek();
     }
