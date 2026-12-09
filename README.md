@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0994-rotting-oranges) |
 | [0215-kth-largest-element-in-an-array](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0500-keyboard-row](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0500-keyboard-row) |
 ## Two Pointers
 |  |
 | ------- |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
+| [0500-keyboard-row](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0500-keyboard-row) |
 ## Binary Search
 |  |
 | ------- |
@@ -366,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0316-remove-duplicate-letters) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [0451-sort-characters-by-frequency](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [0500-keyboard-row](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0500-keyboard-row) |
 ## Greedy
 |  |
 | ------- |
