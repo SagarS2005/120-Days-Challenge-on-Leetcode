@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0994-rotting-oranges) |
 | [0215-kth-largest-element-in-an-array](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0500-keyboard-row](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0500-keyboard-row) |
+| [0078-subsets](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0078-subsets) |
 ## Two Pointers
 |  |
 | ------- |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0136-single-number) |
 | [0693-binary-number-with-alternating-bits](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0693-binary-number-with-alternating-bits) |
 | [0222-count-complete-tree-nodes](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0222-count-complete-tree-nodes) |
+| [0078-subsets](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0078-subsets) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -689,6 +691,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0113-path-sum-ii](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0113-path-sum-ii) |
 | [0797-all-paths-from-source-to-target](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0797-all-paths-from-source-to-target) |
+| [0078-subsets](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0078-subsets) |
 ## Binary Search Tree
 |  |
 | ------- |
