@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0500-keyboard-row](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0500-keyboard-row) |
 | [0078-subsets](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0078-subsets) |
+| [0046-permutations](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0046-permutations) |
 ## Two Pointers
 |  |
 | ------- |
@@ -692,6 +693,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0113-path-sum-ii](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0113-path-sum-ii) |
 | [0797-all-paths-from-source-to-target](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0797-all-paths-from-source-to-target) |
 | [0078-subsets](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0078-subsets) |
+| [0046-permutations](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0046-permutations) |
 ## Binary Search Tree
 |  |
 | ------- |
