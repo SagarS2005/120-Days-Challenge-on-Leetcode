@@ -1,30 +1,33 @@
 class Solution {
-        List<List<Integer>> ans = new ArrayList<>();
-        Set<Integer> set = new HashSet<>();
-    public List<List<Integer>> permute(int[] nums) {
-        solve(nums, new ArrayList<>());
+    List<List<Integer>> res = new ArrayList<>();
+    int n;
 
-        return ans;
+    public List<List<Integer>> permute(int[] nums) {
+        n = nums.length;
+        solve(0, nums);
+        return res;
     }
-    
-    private void solve(int [] nums, List<Integer> list ){
-        if(list.size() == nums.length){
-            ans.add(new ArrayList<>(list));
+
+    private void solve(int idx, int[] nums) {
+        if (idx == n) {
+            List<Integer> list = new ArrayList<>();
+            for (int num : nums) {
+                list.add(num);
+            }
+            res.add(list);
             return;
         }
 
-        for(int i = 0; i< nums.length; i++){
-            int curr = nums[i];
-
-            if(!set.contains(curr)){
-                set.add(curr);
-                list.add(curr);
-                solve(nums, list);
-
-                set.remove(curr);
-                list.remove(list.size() -1);
-            }
-
+        for (int i = idx; i < n; i++) {
+            swap(nums, i, idx);
+            solve(idx + 1, nums);
+            swap(nums, i, idx); // Backtrack
         }
+    }
+
+    private void swap(int[] nums, int i, int j) {
+        int temp = nums[i];
+        nums[i] = nums[j];
+        nums[j] = temp;
     }
 }
