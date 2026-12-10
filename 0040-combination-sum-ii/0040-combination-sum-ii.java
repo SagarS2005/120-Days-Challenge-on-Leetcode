@@ -14,26 +14,21 @@ class Solution {
     }
 
     private void solve(int start, int[] nums, int target, List<Integer> list){
-        if(target < 0) return;
-
         if( target == 0){
             res.add(new ArrayList<>(list));
             return;
         }
 
         for(int i= start; i < n; i++){
-            if(i > 0 && nums[i] == nums[i-1]) continue;
+            if(i > start && nums[i] == nums[i-1]) continue;
             int curr = nums[i];
-            if(map.get(curr) <= 0){
-                continue;
-            }
-            map.put(curr, map.get(curr) -1);    // reducing freq;
             
+            if(curr > target) break;
             list.add(curr);
 
-            solve(i, nums, target - curr, list);
+            solve(i+1, nums, target - curr, list);
 
-            map.put(curr, map.get(curr) + 1);
+            
             list.remove(list.size() -1);
         }
     }
