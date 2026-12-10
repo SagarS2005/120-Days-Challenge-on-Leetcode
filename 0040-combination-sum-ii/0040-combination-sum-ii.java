@@ -1,12 +1,9 @@
 class Solution {
     List<List<Integer>> res = new ArrayList<>();
-    Map<Integer, Integer> map = new HashMap();
     int n;
     public List<List<Integer>> combinationSum2(int[] candidates, int target) {
         Arrays.sort(candidates);
-        for(int i: candidates){
-            map.put(i, map.getOrDefault(i, 0) + 1);
-        }
+        
         n = candidates.length;
 
         solve(0, candidates, target, new ArrayList<>());
