@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0078-subsets) |
 | [0046-permutations](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0046-permutations) |
 | [0039-combination-sum](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0040-combination-sum-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -696,6 +697,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0078-subsets) |
 | [0046-permutations](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0046-permutations) |
 | [0039-combination-sum](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0040-combination-sum-ii) |
 ## Binary Search Tree
 |  |
 | ------- |
