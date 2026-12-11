@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0040-combination-sum-ii) |
 | [0090-subsets-ii](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0090-subsets-ii) |
+| [0055-jump-game](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0055-jump-game) |
 ## Two Pointers
 |  |
 | ------- |
@@ -287,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0198-house-robber) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [0542-01-matrix](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0542-01-matrix) |
+| [0055-jump-game](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0055-jump-game) |
 ## Sliding Window
 |  |
 | ------- |
@@ -383,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0316-remove-duplicate-letters](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0561-array-partition](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0561-array-partition) |
+| [0055-jump-game](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0055-jump-game) |
 ## String Matching
 |  |
 | ------- |
