@@ -1,19 +1,11 @@
 class Solution {
     public boolean canJump(int[] nums) {
-        Boolean memo[] = new Boolean[10001];
-        return check(0, nums, memo);
-    }
+        int maxReachable = 0;
 
-    private boolean check(int idx, int[] nums, Boolean[] memo){
-        if(idx >= nums.length -1) return true;
-        if (memo[idx] != null) return memo[idx];
-
-        for(int i = 1 ; i <= nums[idx] ; i++){
-            if(check(idx + i, nums, memo)){
-                memo[idx] = true;
-                return true;
-            }
+        for(int i = 0; i < nums.length; i++){
+            if(i > maxReachable ) return false;
+            maxReachable = Math.max(maxReachable, i + nums[i]);
         }
-        return memo[idx] =false;
+        return true;
     }
 }
