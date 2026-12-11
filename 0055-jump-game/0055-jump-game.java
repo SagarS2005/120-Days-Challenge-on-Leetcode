@@ -1,11 +1,19 @@
 class Solution {
     public boolean canJump(int[] nums) {
-        int maxReachable = 0;
+        // Bottom Up approach
+        int n = nums.length;
+        boolean [] traverse = new boolean[n];
 
-        for(int i = 0; i < nums.length; i++){
-            if(i > maxReachable ) return false;
-            maxReachable = Math.max(maxReachable, i + nums[i]);
+        traverse[0] = true;
+        for(int i = 1; i < n; i++){
+            for( int j = i -1 ; j >= 0; j--){
+                if( traverse[j] && j + nums[j] >= i){
+                    traverse[i] = true;
+                    break;
+                }
+            }
         }
-        return true;
+
+        return traverse[n-1];
     }
 }
