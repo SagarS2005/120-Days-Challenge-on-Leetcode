@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0090-subsets-ii) |
 | [0055-jump-game](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0055-jump-game) |
 | [0948-bag-of-tokens](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0948-bag-of-tokens) |
+| [1353-maximum-number-of-events-that-can-be-attended](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 ## Two Pointers
 |  |
 | ------- |
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0561-array-partition) |
 | [0215-kth-largest-element-in-an-array](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0948-bag-of-tokens](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0948-bag-of-tokens) |
+| [1353-maximum-number-of-events-that-can-be-attended](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 ## Math
 |  |
 | ------- |
@@ -390,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0561-array-partition) |
 | [0055-jump-game](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0055-jump-game) |
 | [0948-bag-of-tokens](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0948-bag-of-tokens) |
+| [1353-maximum-number-of-events-that-can-be-attended](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 ## String Matching
 |  |
 | ------- |
@@ -415,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0215-kth-largest-element-in-an-array](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+| [1353-maximum-number-of-events-that-can-be-attended](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 ## Monotonic Queue
 |  |
 | ------- |
