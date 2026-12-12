@@ -16,6 +16,10 @@ class Solution {
         //  Keep going while items remain in array OR heap
         while( i < n || !minHeap.isEmpty() ){
 
+            // If no events present in minHeap then, fast-forward 'day' to the next event's startDay of events array 
+            if (minHeap.isEmpty()) {
+               day = events[i][0];
+            }
             // Add all events that start on or before 'day' into the heap
             while( i < n && events[i][0] <= day) {
 
