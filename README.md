@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0040-combination-sum-ii) |
 | [0090-subsets-ii](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0090-subsets-ii) |
 | [0055-jump-game](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0055-jump-game) |
+| [0948-bag-of-tokens](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0948-bag-of-tokens) |
 ## Two Pointers
 |  |
 | ------- |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0086-partition-list](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0086-partition-list) |
 | [0234-palindrome-linked-list](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0948-bag-of-tokens](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0948-bag-of-tokens) |
 ## Hash Table
 |  |
 | ------- |
@@ -202,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0561-array-partition](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0561-array-partition) |
 | [0215-kth-largest-element-in-an-array](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0948-bag-of-tokens](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0948-bag-of-tokens) |
 ## Math
 |  |
 | ------- |
@@ -386,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0561-array-partition](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0561-array-partition) |
 | [0055-jump-game](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0055-jump-game) |
+| [0948-bag-of-tokens](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0948-bag-of-tokens) |
 ## String Matching
 |  |
 | ------- |
