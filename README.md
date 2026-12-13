@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0948-bag-of-tokens](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0948-bag-of-tokens) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [0435-non-overlapping-intervals](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0435-non-overlapping-intervals) |
+| [0746-min-cost-climbing-stairs](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0746-min-cost-climbing-stairs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -297,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0542-01-matrix) |
 | [0055-jump-game](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0055-jump-game) |
 | [0435-non-overlapping-intervals](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0435-non-overlapping-intervals) |
+| [0746-min-cost-climbing-stairs](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0746-min-cost-climbing-stairs) |
 ## Sliding Window
 |  |
 | ------- |
