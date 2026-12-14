@@ -529,6 +529,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0075-sort-colors) |
 ## Memoization
 |  |
 | ------- |
@@ -785,4 +786,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0210-course-schedule-ii) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
