@@ -6,10 +6,9 @@ class Solution {
     private boolean checkPalindrome(String  s, int start, int end, boolean deleted){
        while(start <= end){
             if(s.charAt(start) != s.charAt(end)){
-                if(!deleted){
-                    return checkPalindrome(s, start + 1, end, true) || checkPalindrome(s, start, end -1,  true);
-                }
-                return false;
+                if(deleted) return false;
+                return checkPalindrome(s, start + 1, end, true) || checkPalindrome(s, start, end -1,  true);
+                
             }
             start ++;
             end--;
