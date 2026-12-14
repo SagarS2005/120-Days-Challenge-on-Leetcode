@@ -1,29 +1,44 @@
 class Solution {
     public int trap(int[] height) {
-        int leftB = 0, rightB= 0;
-        int left = 0, right = height.length-1;
-        int totalWater = 0;
-        while(left < right){
-            if(height[left] < height[right]){
-                if(leftB > height[left]){
-                    totalWater += leftB - height[left];
-                }
-                else{
-                    leftB = height[left];
-                }
-                left++;
+        int n = height.length ;  // 6;
+        int leftB [] = new int[n ];
+        int rightB [] = new int[n ];
+        
+        int left = height[0];
+        int right = height[n-1];
+        int i = 1;
+       while( i < n){
+            if(height[i] > left){
+                leftB[i] = height[i];
+                left = leftB[i];
             }
             else{
-                if(rightB > height[right]){
-                    totalWater += rightB - height[right];
-                }
-                else{
-                    rightB = height[right];
-                }
-                right--;
+                leftB[i] = left;
             }
-            
+            i++;
         }
-        return totalWater;
+   
+
+        int j = n-2; 
+        while(j >= 0){
+            if(height[j] > right){
+                rightB[j] = height[j];
+                right = rightB[j];
+            }
+            else{
+                rightB[j] =right;
+            }
+            j--;
+        }
+
+        int ans = 0;
+        for(int k = 0; k< n; k++){
+            if(leftB[k] == 0 || rightB[k] == 0){
+                continue;
+            }
+            else ans += Math.min(leftB[k], rightB[k]) - height[k];
+        }
+
+        return ans;
     }
 }
