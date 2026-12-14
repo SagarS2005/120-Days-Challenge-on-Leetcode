@@ -1,24 +1,25 @@
 class Solution {
     public boolean validPalindrome(String s) {
-        int left = 0;
-        int right = s.length()-1;
-        while(left<right){
-            if(s.charAt(left)!=s.charAt(right)){
-                return isPalindrome(s,left,right-1)||isPalindrome(s,left+1,right);
+        int start = 0;
+        int end = s.length() -1;
+
+        while(start <= end){
+            if(s.charAt(start) != s.charAt(end)){
+                return checkPalindrome(s, start + 1, end) || checkPalindrome(s, start, end -1);
             }
-            left++;
-            right--;
+            start ++;
+            end--;
         }
         return true;
     }
 
-    boolean isPalindrome(String s , int left , int right){
-        while(left<right){
-            if(s.charAt(left)!=s.charAt(right)){
+    private boolean checkPalindrome(String  s, int start, int end){
+        while(start <= end){
+            if(s.charAt(start) != s.charAt(end)){
                 return false;
             }
-            left++;
-            right--;
+            start++;
+            end--;
         }
         return true;
     }
