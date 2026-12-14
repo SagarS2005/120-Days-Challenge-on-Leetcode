@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0746-min-cost-climbing-stairs](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0213-house-robber-ii](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0213-house-robber-ii) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Two Pointers
 |  |
 | ------- |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0948-bag-of-tokens](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0948-bag-of-tokens) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Hash Table
 |  |
 | ------- |
@@ -191,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [0004-median-of-two-sorted-arrays](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0222-count-complete-tree-nodes](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0222-count-complete-tree-nodes) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Sorting
 |  |
 | ------- |
