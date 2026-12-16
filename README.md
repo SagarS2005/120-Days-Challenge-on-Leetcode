@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0064-minimum-path-sum](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0064-minimum-path-sum) |
 | [0931-minimum-falling-path-sum](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0931-minimum-falling-path-sum) |
+| [0416-partition-equal-subset-sum](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0416-partition-equal-subset-sum) |
 ## Two Pointers
 |  |
 | ------- |
@@ -308,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0213-house-robber-ii) |
 | [0064-minimum-path-sum](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0064-minimum-path-sum) |
 | [0931-minimum-falling-path-sum](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0931-minimum-falling-path-sum) |
+| [0416-partition-equal-subset-sum](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0416-partition-equal-subset-sum) |
 ## Sliding Window
 |  |
 | ------- |
@@ -796,4 +798,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0075-sort-colors) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
