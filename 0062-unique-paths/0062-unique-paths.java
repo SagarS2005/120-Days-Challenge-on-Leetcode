@@ -1,17 +1,17 @@
 class Solution {
     public int uniquePaths(int m, int n) {
-        int dp[][] = new int[m][n]; // for storing the previously calculated cell
-        return countPaths(m-1 ,n-1, dp);
-    }
+        int[] aboveRow = new int[n];
+        Arrays.fill(aboveRow, 1);
 
-    private int countPaths(int row, int col, int [][] dp){
-        if(row == 0 || col == 0) return 1;
-        
-        if(dp[row][col] != 0){
-            return dp[row][col];
+        for (int row = 1; row < m; row++) {
+            int[] currentRow = new int[n];
+            Arrays.fill(currentRow, 1);
+            for (int col = 1; col < n; col++) {
+                currentRow[col] = currentRow[col - 1] + aboveRow[col];
+            }
+            aboveRow = currentRow;
         }
 
-        dp[row][col] = countPaths(row -1, col, dp) + countPaths(row, col-1, dp);
-        return dp[row][col];
+        return aboveRow[n - 1];        
     }
 }
