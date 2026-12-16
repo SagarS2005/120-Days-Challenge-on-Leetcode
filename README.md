@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0213-house-robber-ii](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0213-house-robber-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0064-minimum-path-sum](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0064-minimum-path-sum) |
 ## Two Pointers
 |  |
 | ------- |
@@ -304,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0746-min-cost-climbing-stairs](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0213-house-robber-ii](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0213-house-robber-ii) |
+| [0064-minimum-path-sum](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0064-minimum-path-sum) |
 ## Sliding Window
 |  |
 | ------- |
@@ -446,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0733-flood-fill) |
 | [0542-01-matrix](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0994-rotting-oranges) |
+| [0064-minimum-path-sum](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0064-minimum-path-sum) |
 ## Simulation
 |  |
 | ------- |
