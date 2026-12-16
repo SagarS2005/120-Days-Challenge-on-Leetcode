@@ -1,31 +1,26 @@
-import java.util.Arrays;
-
 class Solution {
     public int rob(int[] nums) {
-        int n = nums.length;
-        if (n == 0) return 0;
-        if (n == 1) return nums[0];
+        if(nums.length == 0) return 0;
+        if(nums.length == 1) return nums[0];
+        int n = nums.length -1;
 
-        // Case 1: Exclude the last house -> consider indices [0 ... n - 2]
-        int[] dp1 = new int[n];
-        Arrays.fill(dp1, -1);
-        int ans1 = check(n - 2, 0, nums, dp1);
+        int dp[] = new int[n+1];
+        Arrays.fill(dp, -1);
+        int skipLast = check( n-1, 0, nums, dp) ;
 
-        // Case 2: Exclude the first house -> consider indices [1 ... n - 1]
-        int[] dp2 = new int[n];
-        Arrays.fill(dp2, -1);
-        int ans2 = check(n - 1, 1, nums, dp2);
+        
+        Arrays.fill(dp, -1);
+        int skipFirst = check ( n, 1, nums, dp);
 
-        return Math.max(ans1, ans2);
+        return Math.max(skipFirst, skipLast);
     }
 
-    private int check(int idx, int start, int[] nums, int[] dp) {
-        // Stop once we go past the allowed starting house
-        if (idx < start) {
+    private int check( int idx, int start, int[] nums, int [] dp){
+        if(idx < start){
             return 0;
         }
 
-        if (dp[idx] != -1) {
+        if(dp[idx] != -1){
             return dp[idx];
         }
 
@@ -34,5 +29,6 @@ class Solution {
 
         dp[idx] = Math.max(take, skip);
         return dp[idx];
+
     }
 }
