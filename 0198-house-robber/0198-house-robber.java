@@ -1,43 +1,33 @@
 class Solution {
-    // public int rob(int[] nums) {
-    //     int n = nums.length;
-
-    //     if (n == 0) return 0;
-    //     if (n == 1) return nums[0];
-
-    //     int[] dp = new int[n];
-
-    //     dp[0] = nums[0];
-    //     dp[1] = Math.max(nums[0], nums[1]);
-
-    //     for (int i = 2; i < n; i++) {
-    //         int take = dp[i - 2] + nums[i];
-    //         int skip = dp[i - 1];
-
-    //         dp[i] = Math.max(take, skip);
-    //     }
-
-    //     return dp[n - 1];
-    // }
-    
     public int rob(int[] nums) {
-        int n = nums.length;
+        int n = nums.length  -1;
+        int dp[] = new int[n+1];
+        Arrays.fill(dp, -1);
+        return check(nums, n, dp);
+    }
 
-        if (n == 0) return 0;
+    private int check(int [] nums, int idx, int [] dp){
+        // if(idx < 0){
+        //     return ans; 
+        // }
 
-        int prev2 = 0;
-        int prev1 = 0;
+        // int takeHouse  = check(nums, idx -2, ans + nums[idx]); // take 
+        // int skipCurrHouse = check(nums, idx -1, ans );
 
-        for (int i = 0; i < n; i++) {
-            int take = prev2 + nums[i];
-            int skip = prev1;
+        // return Math.max(takeHouse, skipCurrHouse);
 
-            int curr = Math.max(take, skip);
-
-            prev2 = prev1;
-            prev1 = curr;
+        if(idx < 0){
+            return 0;
         }
 
-        return prev1;
+        if(dp[idx] != -1){
+            return dp[idx];
+        }
+
+        int takeHouse  = check(nums, idx -2, dp ) + nums[idx]; 
+        int skipCurrHouse = check(nums, idx -1, dp );
+
+        dp[idx] = Math.max(takeHouse, skipCurrHouse);
+        return dp[idx];
     }
 }
