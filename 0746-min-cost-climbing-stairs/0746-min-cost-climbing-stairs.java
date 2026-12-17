@@ -1,33 +1,21 @@
 class Solution {
     public int minCostClimbingStairs(int[] cost) {
         int n = cost.length;
-        int dp[] = new int[n + 1];
+        int [] dp = new int[n + 1];     // 
         Arrays.fill(dp, -1);
-        return check( n, cost, dp);
+        return check(cost, n ,dp);
     }
 
-    private int check( int n, int [] cost, int []dp){
-        // if(n <= 1) {
-        //     return 0;
-        // }
+    private int check(int[] cost, int idx, int [] dp){
+        if( idx <= 1 ) return 0;    // no cost if start from 0 or 1;
 
-        dp[0] = 0;
-        dp[1] = 0;
-
-        // if(dp[n] != -1){
-        //     return dp[n];
-        // }
-        
-        // int first = check(n - 1, cost, dp) + cost[n - 1];
-
-        // int second = check(n - 2, cost, dp) + cost[n - 2];
-        int i = 2;
-        while(i <= n){
-            dp[i] = Math.min(dp[i - 1] + cost[i -1], dp[i-2] + cost[i - 2]);
-            i++;
+        if(dp[idx ] != -1){
+            return dp[idx];
         }
+        int takeOneStep = check(cost, idx -1, dp) + cost[idx - 1];  // take first stair as first step
 
-        // dp[n] = Math.min(first, second);
-        return dp[n];
+        int takeTwoStep = check(cost, idx -2 , dp) + cost[idx - 2];  // take second stair as second
+
+        return dp[idx] = Math.min(takeOneStep, takeTwoStep);
     }
 }
