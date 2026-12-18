@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0064-minimum-path-sum) |
 | [0931-minimum-falling-path-sum](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0931-minimum-falling-path-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0063-unique-paths-ii](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0063-unique-paths-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -310,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0064-minimum-path-sum) |
 | [0931-minimum-falling-path-sum](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0931-minimum-falling-path-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0063-unique-paths-ii](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0063-unique-paths-ii) |
 ## Sliding Window
 |  |
 | ------- |
@@ -454,6 +456,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0994-rotting-oranges) |
 | [0064-minimum-path-sum](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0064-minimum-path-sum) |
 | [0931-minimum-falling-path-sum](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0931-minimum-falling-path-sum) |
+| [0063-unique-paths-ii](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0063-unique-paths-ii) |
 ## Simulation
 |  |
 | ------- |
