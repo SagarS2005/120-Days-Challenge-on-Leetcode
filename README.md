@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0931-minimum-falling-path-sum](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0931-minimum-falling-path-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0063-unique-paths-ii](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0063-unique-paths-ii) |
+| [0189-rotate-array](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0189-rotate-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0948-bag-of-tokens](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0948-bag-of-tokens) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0189-rotate-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -238,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0062-unique-paths) |
 | [0002-add-two-numbers](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0002-add-two-numbers) |
 | [0445-add-two-numbers-ii](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0445-add-two-numbers-ii) |
+| [0189-rotate-array](https://github.com/SagarS2005/120-Days-Challenge-on-Leetcode/tree/master/0189-rotate-array) |
 ## Bit Manipulation
 |  |
 | ------- |
